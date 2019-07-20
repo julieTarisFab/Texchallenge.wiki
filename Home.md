@@ -1,5 +1,10 @@
 # TEXCHALLENGE IN TIMELAB
 ![weaving loom schema](https://github.com/julieTarisFab/Texchallenge/blob/master/photos/texchallenge-timelab%20(17).jpg)
+![weaving loom schema](https://github.com/julieTarisFab/Texchallenge/blob/master/photos/texchallenge-timelab%20(18).jpg)
+
+## DAY 1
+![weaving loom schema](https://github.com/julieTarisFab/Texchallenge/blob/master/photos/texchallenge-timelab%20(13).jpg)
+![weaving loom schema](https://github.com/julieTarisFab/Texchallenge/blob/master/photos/texchallenge-timelab%20(14).jpg)
 
 ## DAY 2
 
@@ -15,12 +20,13 @@
 ![weaving loom schema](https://github.com/julieTarisFab/Texchallenge/blob/master/photos/texchallenge-timelab%20(7).jpg)   
 ![weaving loom schema](https://github.com/julieTarisFab/Texchallenge/blob/master/photos/texchallenge-timelab%20(8).jpg)   
 ![weaving loom schema](https://github.com/julieTarisFab/Texchallenge/blob/master/photos/texchallenge-timelab%20(9).jpg)
-
 ![weaving loom schema](https://github.com/julieTarisFab/Texchallenge/blob/master/photos/texchallenge-timelab%20(10).jpg)
 ![weaving loom schema](https://github.com/julieTarisFab/Texchallenge/blob/master/photos/texchallenge-timelab%20(11).jpg)
 
 ### 3D modeling of the shuttle for the loom and shuttle weaving bobbin
 ![weaving loom schema](https://github.com/julieTarisFab/Texchallenge/blob/master/photos/texchallenge-timelab%20(20).jpg)
+![weaving loom schema](https://github.com/julieTarisFab/Texchallenge/blob/master/photos/texchallenge-timelab%20(40).jpg)
+![weaving loom schema](https://github.com/julieTarisFab/Texchallenge/blob/master/photos/texchallenge-timelab%20(41).jpg)
 
 ### slide for the shuttle loom
 ![weaving loom schema](https://github.com/julieTarisFab/Texchallenge/blob/master/photos/texchallenge-timelab%20(21).jpg)
