@@ -11,6 +11,9 @@
 ### Démonstration 
 **yarn winding machine for weaving**
 
+<iframe src="https://player.vimeo.com/video/349200033" width="640" height="564" frameborder="0" allow="autoplay; fullscreen" allowfullscreen></iframe>
+<iframe src="https://player.vimeo.com/video/349199998" width="640" height="564" frameborder="0" allow="autoplay; fullscreen" allowfullscreen></iframe>
+
 ![weaving loom schema](https://github.com/julieTarisFab/Texchallenge/blob/master/photos/texchallenge-timelab%20(1).jpg)
 ![weaving loom schema](https://github.com/julieTarisFab/Texchallenge/blob/master/photos/texchallenge-timelab%20(2).jpg)
 ![weaving loom schema](https://github.com/julieTarisFab/Texchallenge/blob/master/photos/texchallenge-timelab%20(3).jpg)
